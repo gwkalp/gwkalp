@@ -71,5 +71,5 @@ I am a Software and Embedded Systems Developer with hands-on experience spanning
 ### 📬 Connect With Me
 
 * **GitHub:** [@gwkalp](https://github.com/gwkalp)
-* **Email:** *your.email@example.com*
-* **LinkedIn:** *[linkedin.com/in/gwkalp](https://linkedin.com)*
+* **Email:** *gokalpbugra@proton.me*
+
