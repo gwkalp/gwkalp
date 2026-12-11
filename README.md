@@ -45,13 +45,13 @@ I build things that sit close to hardware: ESP32 and Arduino devices, autonomous
 * **[Movies-and-Books-Logging](https://github.com/gwkalp/Movies-and-Books-Logging)** — Social diary for films and books: library, feed, follows, likes and replies. Flask and PostgreSQL.
 * **[Cargo-Management-](https://github.com/gwkalp/Cargo-Management-)** — Plans cargo routes between districts with OSRM and calculates vehicle rental and fuel costs. Flask.
 * **[Budget-and-Time-Optimization-for-Different-Transportation-Methods](https://github.com/gwkalp/Budget-and-Time-Optimization-for-Different-Transportation-Methods)** — Java app that compares routes across transport options by cost and time.
-* **[Medical-Rendevous-and-Checkup-System](https://github.com/gwkalp/Medical-Rendevous-and-Checkup-System)** — Doctor and patient appointment system with email notifications. Java Swing and PostgreSQL.
+* **[Medical-Rendevous-and-Checkup-System](https://github.com/gwkalp/Medical-Rendevous-and-Checkup-System)** — Diabetes tracking for doctors and patients: blood sugar logs, warnings, insulin suggestions, diet and exercise plans. Java Swing and PostgreSQL.
 * **[Exam-Scheduler-System](https://github.com/gwkalp/Exam-Scheduler-System)** — Builds midterm, final and make-up exam timetables with seating plans, exported to Excel and PDF. Java.
 
 #### Games
 * **[Strategical-Card-Game-in-Java](https://github.com/gwkalp/Strategical-Card-Game-in-Java)** — Turn-based war card game with land, sea and air units. Java Swing.
 * **[War-Sim-in-C-](https://github.com/gwkalp/War-Sim-in-C-)** — Battle simulation in C with SDL2. Units, heroes and creatures are loaded from JSON.
-* **[Wordle-Mobile-Game](https://github.com/gwkalp/Wordle-Mobile-Game)** — Word guessing game in Flutter with a Turkish dictionary.
+* **[Wordle-Mobile-Game](https://github.com/gwkalp/Wordle-Mobile-Game)** — Word puzzle in Flutter: form Turkish words from touching letters on a grid, with jokers and a scoreboard.
 
 ---
 
